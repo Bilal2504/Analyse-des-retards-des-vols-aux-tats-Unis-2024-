@@ -62,14 +62,6 @@ Il permet également d'analyser :
 - Les principales causes des retards.
 - La répartition des vols retardés.
 
----
-
-## 🖼️ Aperçu du tableau de bord
-
-<img width="1671" height="942" alt="dashboard" src="https://github.com/user-attachments/assets/6860f176-40aa-4e24-9749-c61571127d6d" />
-
----
-
 ## 🎯 Compétences mises en œuvre
 
 - Nettoyage et préparation de données
